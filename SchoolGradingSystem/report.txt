@@ -1,0 +1,7 @@
+ID	Name			Score	Grade
+--------------------------------------------------
+101	Racheal Owusu       	84	A
+102	Frank Johnson       	72	B
+103	Kojo Fosu           	65	C
+104	Helen White         	58	D
+105	Daniel Tomey        	47	F

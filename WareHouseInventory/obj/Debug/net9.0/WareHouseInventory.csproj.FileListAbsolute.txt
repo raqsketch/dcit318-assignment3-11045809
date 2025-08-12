@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\WareHouseInventory\bin\Debug\net9.0\WareHouseInventory.exe
+C:\Users\HP\Desktop\WareHouseInventory\bin\Debug\net9.0\WareHouseInventory.deps.json
+C:\Users\HP\Desktop\WareHouseInventory\bin\Debug\net9.0\WareHouseInventory.runtimeconfig.json
+C:\Users\HP\Desktop\WareHouseInventory\bin\Debug\net9.0\WareHouseInventory.dll
+C:\Users\HP\Desktop\WareHouseInventory\bin\Debug\net9.0\WareHouseInventory.pdb
+C:\Users\HP\Desktop\WareHouseInventory\obj\Debug\net9.0\WareHouseInventory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\WareHouseInventory\obj\Debug\net9.0\WareHouseInventory.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\WareHouseInventory\obj\Debug\net9.0\WareHouseInventory.AssemblyInfo.cs
+C:\Users\HP\Desktop\WareHouseInventory\obj\Debug\net9.0\WareHouseInventory.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\WareHouseInventory\obj\Debug\net9.0\WareHouseInventory.dll
+C:\Users\HP\Desktop\WareHouseInventory\obj\Debug\net9.0\refint\WareHouseInventory.dll
+C:\Users\HP\Desktop\WareHouseInventory\obj\Debug\net9.0\WareHouseInventory.pdb
+C:\Users\HP\Desktop\WareHouseInventory\obj\Debug\net9.0\WareHouseInventory.genruntimeconfig.cache
+C:\Users\HP\Desktop\WareHouseInventory\obj\Debug\net9.0\ref\WareHouseInventory.dll

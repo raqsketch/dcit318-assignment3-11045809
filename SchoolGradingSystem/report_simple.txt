@@ -1,0 +1,5 @@
+Racheal Owusu (ID: 101): Score = 84, Grade = A
+Frank Johnson (ID: 102): Score = 72, Grade = B
+Kojo Fosu (ID: 103): Score = 65, Grade = C
+Helen White (ID: 104): Score = 58, Grade = D
+Daniel Tomey (ID: 105): Score = 47, Grade = F
